@@ -1,0 +1,9 @@
+{
+    "name": "document-uploader",
+    "components": {
+        "selectorPrefix": "comp"
+    },
+    "modules": {
+        "idPrefix": "mod"
+    }
+}
